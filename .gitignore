@@ -1,0 +1,8 @@
+dist/
+.vs/
+*.user
+*.pdb
+FFG-*-test.txt
+preview-*.png
+Thumbs.db
+
