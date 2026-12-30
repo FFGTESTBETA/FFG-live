@@ -1,0 +1,15 @@
+FFG LIVE 4.0 BETA 1   |   Windows x64
+
+ENGLISH
+Extract the zip and run FFG-Live.exe as a regular user. This unsigned beta targets Windows 10 version 2004 or later / Windows 11 x64, .NET Framework 4.8 and Direct3D feature level 11_0.
+Start with Run demo. Space toggles comparison. Esc exits. For a game try 2x Balanced in windowed or borderless mode with spare GPU capacity. Avoid competitive play. Do not bypass blocked capture.
+Ctrl + F8 starts on the foreground window. Ctrl + F9 or Alt + Tab stops. Ctrl + F5 toggles comparison, Ctrl + F6 and F7 adjust brightness.
+If hotkeys are unavailable, click Start in 5 s and switch to your game. FFG will capture whichever window has focus at the end of the countdown. Stop cancels it. Alt + Tab ends a session.
+20x MEME is experimental. Submitted frames are not visible FPS. Interpolation adds delay. No video files are recorded or sent.
+Live capture and hotkeys were blocked in the build environment. See TESTS.md for checks. No compatibility guarantee. No installer is needed. Close the app and delete its folder to remove it.
+
+ITALIANO
+Estrai l'archivio e avvia FFG-Live.exe senza privilegi di amministratore. Il file non ha firma digitale. Il pulsante Italiano cambia lingua.
+Prima prova la demo. In gioco parti da 2x Bilanciato e scegli la finestra senza bordi. Ctrl + F8 avvia. Ctrl + F9 o Alt + Tab ferma. Se le scorciatoie sono occupate, usa Avvia tra 5 s e porta subito il gioco in primo piano.
+La cattura in gioco e le scorciatoie erano bloccate nell'ambiente di prova. Leggi ITALIANO.md per istruzioni e limiti. Nessun programma di installazione.
+
